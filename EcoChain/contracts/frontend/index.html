@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EcoChain — transparent recycling rewards for a cleaner tomorrow." />
+  <title>EcoChain · Circular impact, made visible</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="premium.css" />
+</head>
+<body>
+  <div class="demo-bar" id="mode-bar"><span class="pulse-dot"></span><strong>CHAIN STATUS</strong><span id="mode-message">Connect MetaMask on Sepolia to load contract records.</span></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#overview" aria-label="EcoChain home"><span class="brand-mark">↗</span><span>Eco<span>Chain</span></span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+      <a class="nav-link active" href="#overview">Overview</a>
+      <a class="nav-link" href="#citizen">Citizen</a>
+      <a class="nav-link" href="#collector">Collector</a>
+      <a class="nav-link" href="#admin">Admin</a>
+      <a class="nav-link" href="#rewards">Rewards</a>
+    </nav>
+    <div class="header-actions"><span class="network-pill" id="network-pill"><span class="live-dot"></span><span id="network-label">Not connected</span></span><button class="button button-ghost wallet-button" id="wallet-btn">Connect wallet</button><button class="avatar-btn" id="account-avatar" title="Wallet account">--</button><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="overview">
+      <div class="hero-landscape" aria-hidden="true"></div>
+      <h1 class="hero-title" aria-label="Waste into worth"><span class="hero-title-first">WASTE</span><span class="hero-title-second"><span>INTO</span><span>WORTH</span></span></h1>
+      <div class="hero-visual" aria-label="Illustration of a living planet and connected recycling economy">
+        <svg class="eco-illustration" viewBox="0 0 900 760" role="img" aria-labelledby="eco-art-title eco-art-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="eco-art-title">A living planet at the center of the circular economy</title>
+          <desc id="eco-art-desc">A green miniature world with forests, mountains, clean energy and glowing transparent rings representing verified material journeys.</desc>
+          <defs>
+            <radialGradient id="earth" cx="35%" cy="25%" r="78%"><stop stop-color="#b4ed84"/><stop offset=".35" stop-color="#45a95f"/><stop offset=".75" stop-color="#146046"/><stop offset="1" stop-color="#073a30"/></radialGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5fff9" stop-opacity=".83"/><stop offset=".42" stop-color="#b1e7d1" stop-opacity=".1"/><stop offset="1" stop-color="#fafffb" stop-opacity=".62"/></linearGradient>
+            <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7f18e"/><stop offset=".5" stop-color="#60bc69"/><stop offset="1" stop-color="#267857"/></linearGradient>
+            <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a5f5cc"/><stop offset=".5" stop-color="#46d9a4"/><stop offset="1" stop-color="#d5f58f"/></linearGradient>
+            <clipPath id="planet-clip"><circle cx="450" cy="361" r="220"/></clipPath>
+            <filter id="planet-shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="20"/></filter>
+          </defs>
+          <ellipse cx="454" cy="619" rx="260" ry="45" fill="#36c78d" opacity=".22" filter="url(#planet-shadow)"/>
+          <ellipse cx="450" cy="364" rx="288" ry="106" fill="none" stroke="url(#orbit)" stroke-width="3" opacity=".72" transform="rotate(-25 450 364)"/>
+          <ellipse cx="450" cy="364" rx="278" ry="118" fill="none" stroke="#b7f2d7" stroke-width="1.5" opacity=".44" transform="rotate(28 450 364)"/>
+          <circle cx="450" cy="361" r="237" fill="#d5ffdd" opacity=".09"/>
+          <circle cx="450" cy="361" r="228" fill="url(#glass)" stroke="#ecfff5" stroke-width="4" opacity=".9"/>
+          <circle cx="450" cy="361" r="220" fill="url(#earth)"/>
+          <g clip-path="url(#planet-clip)">
+            <path d="M213 350q36-78 90-72l29-39 38 11 18 32 51 9 24 33-16 27-56 10-20 31-47 7-23 36-36 2-21-32-43-8z" fill="url(#land)" opacity=".97"/>
+            <path d="M399 214q44-34 89-5l16 26 50-12 36 34-14 37 35 29-20 43-54 11-28 38-43-7-5-48-36-14-24-39-39-11 12-32-20-24z" fill="#83ce72" opacity=".94"/>
+            <path d="M461 407l34 17 12 41-20 43-4 53-38 30-16-38 10-42-18-37z" fill="#4eaa62"/>
+            <path d="M214 367q87-41 162 6t132 14q70-36 160 1v216H214z" fill="#0c4537" opacity=".2"/>
+            <path d="M276 498q75-51 155-13t173-6v117H276z" fill="#7bd17d" opacity=".46"/>
+            <path d="M285 291q44 17 89 4m91-55q45 23 80 6m-11 245q39-29 89-11" fill="none" stroke="#dbf7aa" stroke-width="6" opacity=".43" stroke-linecap="round"/>
+            <g fill="#e3f5a9"><circle cx="317" cy="285" r="5"/><circle cx="345" cy="317" r="4"/><circle cx="558" cy="278" r="5"/><circle cx="604" cy="331" r="4"/><circle cx="526" cy="466" r="5"/><circle cx="377" cy="458" r="4"/></g>
+            <g stroke="#d7f9cf" stroke-width="4" stroke-linecap="round" opacity=".9"><path d="M338 354v-30m-12 13 12-13 11 14"/><path d="M566 383v-34m-13 15 13-15 12 15"/><path d="M410 524v-28m-11 12 11-12 10 12"/></g>
+          </g>
+          <circle cx="450" cy="361" r="220" fill="none" stroke="#eafff5" stroke-width="2" opacity=".58"/>
+          <path d="M292 222a220 220 0 0 1 285-28" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+          <path d="M633 241l10 29-29-7" fill="#eafff5" opacity=".88"/>
+          <g fill="#d6ffe8" stroke="#f1fff6" stroke-width="2"><circle cx="208" cy="439" r="8"/><circle cx="716" cy="285" r="7"/><circle cx="621" cy="576" r="6"/></g>
+          <g transform="translate(679 446)"><circle r="51" fill="#effff5" opacity=".93"/><circle r="41" fill="#1c764f"/><path d="M15-9a18 18 0 0 0-31-8m-3 17a18 18 0 0 0 31 9m-30-26 1 10 10-4m17 20-1-10-10 4" fill="none" stroke="#c7f3a5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+          <g transform="translate(214 277)"><circle r="35" fill="#f2fff7" opacity=".9"/><path d="M-14-5h28v19h-28zM-10-13h20v8h-20z" fill="#2a865c"/><path d="M-8 1h16M-8 7h12" stroke="#d8f5df" stroke-width="2" stroke-linecap="round"/></g>
+          <g fill="#a8f2ca"><circle cx="328" cy="124" r="3"/><circle cx="594" cy="123" r="3"/><circle cx="760" cy="385" r="3"/><circle cx="153" cy="368" r="3"/></g>
+        </svg>
+      </div>
+      <div class="hero-copy">
+        <div class="hero-kicker"><span class="hero-kicker-dot"></span> A better loop starts here</div>
+        <div class="hero-description"><p class="hero-lede">Turning waste into verified impact. EcoChain connects citizens, collectors and communities in one transparent recycling loop.</p><div class="hero-actions"><a class="button button-primary" href="#citizen">Open dashboard <span>↗</span></a><a class="text-button" href="#how-it-works">See how it works <span>→</span></a></div></div>
+        <a class="mission-link" href="#how-it-works"><span>Discover our mission</span><i>↘</i></a>
+      </div>
+    </section>
+
+    <section class="metrics-strip section-shell"><div><strong id="global-waste-value">N/A</strong><span id="global-waste-label">verified waste collected</span></div><div><strong id="global-completed-value">N/A</strong><span>completed collections</span></div><div><strong id="global-citizen-value">N/A</strong><span>citizens with submissions</span></div><div><strong id="global-co2-value">N/A</strong><span>CO2 estimate (needs configured factors)</span></div></section>
+
+    <section class="content-section section-shell" id="how-it-works"><div class="section-heading"><div><span class="eyebrow">THE ECOCHAIN LOOP</span><h2>Make impact part of<br /><em>your everyday.</em></h2></div><p>A simple, trusted flow that connects citizens, collectors and communities around one shared goal.</p></div><div class="steps-grid"><article class="step-card"><span class="step-num">01</span><span class="step-icon">◌</span><h3>Submit proof</h3><p>Log your recycled material and attach evidence in seconds.</p><a href="#citizen">Start a submission →</a></article><article class="step-card featured-step"><span class="step-num">02</span><span class="step-icon">✓</span><h3>Get verified</h3><p>Authorized collectors review every submission with care.</p><a href="#collector">Explore collector view →</a></article><article class="step-card"><span class="step-num">03</span><span class="step-icon">✦</span><h3>Earn & redeem</h3><p>Build points and turn consistent action into meaningful rewards.</p><a href="#rewards">View rewards →</a></article></div></section>
+
+    <section class="dashboard-section section-shell" id="citizen"><div class="dashboard-header"><div><span class="eyebrow">CITIZEN DASHBOARD</span><h2>Your impact, at a glance.</h2><p class="live-account" id="live-account">Connect a Sepolia wallet to load your on-chain activity.</p></div><div class="profile-chip"><span class="profile-initials" id="profile-initials">--</span><span><strong id="profile-name">Wallet not connected</strong><small id="profile-role">No wallet connected</small></span><span>⌄</span></div></div>
+      <div class="stat-grid"><div class="dashboard-stat"><span class="stat-icon green">P</span><small>AVAILABLE POINTS</small><strong id="points-value">N/A</strong><span class="trend"><i id="points-source">Connect wallet to read</i></span></div><div class="dashboard-stat"><span class="stat-icon blue">W</span><small>YOUR VERIFIED WASTE</small><strong id="citizen-waste-value">N/A</strong><span class="trend"><i id="waste-source">Not available on legacy contract</i></span></div><div class="dashboard-stat"><span class="stat-icon amber">V</span><small>COMPLETED SUBMISSIONS</small><strong id="approved-value">N/A</strong><span class="trend"><i id="approved-source">Connect wallet to read</i></span></div><div class="dashboard-stat"><span class="stat-icon teal">CO2</span><small>ESTIMATED CO2 AVOIDED</small><strong id="co2-value">N/A</strong><span class="trend"><i id="co2-source">No conversion factors configured</i></span></div></div>
+      <div class="dashboard-columns">
+        <div class="panel activity-panel">
+          <div class="panel-heading"><div><h3>Verified recycling activity</h3><p>Monthly totals from completed on-chain requests</p></div></div>
+          <div class="line-chart" id="impact-chart"><p class="empty-state" id="chart-empty">Connect a Sepolia wallet to load verified activity.</p><svg id="impact-svg" hidden viewBox="0 0 600 210" preserveAspectRatio="none" role="img" aria-label="Verified monthly recycling totals"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c9c78" stop-opacity=".28"/><stop offset="1" stop-color="#2c9c78" stop-opacity="0"/></linearGradient></defs><path class="area" id="monthly-area" d=""/><path class="line" id="monthly-line" d=""/></svg><div class="x-labels" id="monthly-labels"></div></div>
+          <div class="category-breakdown"><h4>Verified waste by category</h4><div id="category-breakdown"><p class="empty-state">No on-chain data loaded.</p></div></div>
+        </div>
+        <div class="panel form-panel"><div class="panel-heading"><div><h3>Submit waste</h3><p>Submission is saved to the connected contract</p></div><span class="mini-status" id="submit-status">WALLET REQUIRED</span></div>
+          <form id="submission-form">
+            <label>Waste category<select name="wasteType" id="waste-type" required><option value="0">Plastic</option><option value="1">Paper</option><option value="2">Metal</option><option value="3">Glass</option><option value="4">E-Waste</option><option value="5">Organic</option><option value="6">Other</option></select></label>
+            <label id="citizen-other-field" hidden>Material type<input name="otherMaterial" id="other-material" maxlength="120" placeholder="e.g. textile, rubber, mixed waste" /></label>
+            <label>Estimated weight <span class="input-unit">kg</span><input name="quantity" type="number" min="0.001" step="0.001" placeholder="Enter estimated weight" required /></label>
+            <label>Description <textarea name="description" id="waste-description" maxlength="500" rows="2" placeholder="Describe the items and condition" required></textarea></label>
+            <label>Evidence photo <div class="upload-box" id="upload-box"><span class="upload-icon">+</span><span><strong>Select a photo</strong><small>JPG/PNG - file hash stored; photo is not uploaded</small></span><input id="evidence" type="file" accept="image/png,image/jpeg" required /></div></label>
+            <button class="button button-primary full" type="submit">Submit for verification <span>&gt;</span></button><p class="form-note" id="submission-note">No local sample submissions. Connect a wallet and use the v3 contract.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-shell history-section"><div class="section-heading compact"><div><span class="eyebrow">RECENT ACTIVITY</span><h2>Your recycling history</h2></div><a class="text-button" href="#rewards">View all activity →</a></div><div class="table-wrap"><table><thead><tr><th>SUBMISSION</th><th>CATEGORY</th><th>QUANTITY</th><th>DATE</th><th>REWARD</th><th>STATUS</th></tr></thead><tbody id="history-body"><tr><td colspan="6" class="empty-state">Connect a wallet to load your on-chain recycling history.</td></tr></tbody></table></div></section>
+
+    <section class="role-section section-shell" id="collector"><div class="role-heading"><div><span class="eyebrow" id="collector-eyebrow">COLLECTOR VIEW</span><h2>Verify with confidence.</h2><p>Physical review only. No AI classifier or AI confidence score is configured.</p></div><div class="queue-pill"><strong id="queue-count">N/A</strong><span>pending requests</span></div></div><div class="collector-grid"><div class="panel requests-panel"><div class="panel-heading"><div><h3>Verification queue</h3><p>Pending contract requests</p></div><span class="mini-status" id="queue-status">CONNECT WALLET</span></div><div class="request-list" id="request-list"><p class="empty-state">Connect an authorized Sepolia collector wallet to load pending requests.</p></div><div class="collector-history"><h4>Recently processed requests</h4><div id="collector-history"><p class="empty-state">Connect an authorized collector wallet.</p></div></div></div><div class="panel review-panel"><div class="panel-heading"><div><h3>Review submission <span id="review-id">--</span></h3><p id="review-citizen">Select a pending request</p></div><span class="status pending" id="review-status">Awaiting selection</span></div><div class="evidence-preview"><div class="fake-image" id="evidence-preview"><span>HASH</span><strong>Evidence hash only</strong><small>Photo file is not stored by this contract</small></div><div class="evidence-details"><div><span>Citizen category</span><strong id="review-category">--</strong></div><div><span>Citizen description</span><strong id="review-description">--</strong></div><div><span>Estimated weight</span><strong id="review-quantity">--</strong></div><div><span>AI prediction / confidence</span><strong id="classification-status">Unavailable; manual review only</strong></div><div><span>Evidence hash</span><strong id="review-hash">--</strong></div></div></div><div class="verification-fields"><label>Collector-verified category<select id="verified-waste-type"><option value="0">Plastic</option><option value="1">Paper</option><option value="2">Metal</option><option value="3">Glass</option><option value="4">E-Waste</option><option value="5">Organic</option><option value="6">Other</option></select></label><label id="verified-other-field" hidden>Verified material<input id="verified-other-material" maxlength="500" placeholder="Describe verified material" /></label><label>Actual measured weight <span class="input-unit">kg</span><input id="verified-quantity" type="number" min="0.001" step="0.001" placeholder="Required" /></label><label>Collector quality score <input id="quality-score" type="number" min="1" max="100" placeholder="1 to 100; manual review" /></label></div><div class="calculated-reward"><small>ESTIMATED REWARD AT CURRENT RATE</small><strong id="calculated-points">--</strong></div><div class="review-actions"><button class="button button-primary" id="approve-btn" disabled>Verify and complete</button><button class="button button-ghost" id="reject-btn" disabled>Reject request</button></div><p class="form-note" id="review-note">Select a pending request. Reward is issued only after detailed collector verification.</p></div></div></section>
+
+    <section class="admin-section section-shell" id="admin"><div class="section-heading compact"><div><span class="eyebrow">ADMIN CONTROL CENTER</span><h2>Contract activity and settings.</h2></div><span class="owner-pill" id="admin-role">Owner wallet required</span></div><div class="admin-grid"><div class="admin-stat"><small>CITIZENS WITH SUBMISSIONS</small><strong id="admin-citizen-count">N/A</strong><span class="trend">On-chain count</span></div><div class="admin-stat"><small>AUTHORIZED COLLECTORS</small><strong id="admin-collector-count">N/A</strong><span class="trend">On-chain count</span></div><div class="admin-stat"><small>COMPLETED COLLECTIONS</small><strong id="admin-completed-count">N/A</strong><span class="trend">Verified records</span></div><div class="admin-stat"><small>NET POINTS ISSUED</small><strong id="admin-points-issued">N/A</strong><span class="trend">Issued less redeemed</span></div></div><div class="admin-panels"><div class="panel"><div class="panel-heading"><div><h3>Configured reward rates</h3><p>Read from the active contract</p></div></div><div class="rate-list" id="rate-list"><p class="empty-state">Connect the owner wallet to load settings.</p></div><button class="button button-ghost full" id="manage-rates-btn">Update reward rate</button><button class="button button-ghost full" id="manage-co2-btn">Configure CO2 estimate factor</button><div class="rate-list" id="co2-factor-list"><p class="empty-state">Connect the owner wallet to load CO2 factors.</p></div></div><div class="panel"><div class="panel-heading"><div><h3>Authorized collectors</h3><p>Addresses from contract events</p></div></div><div class="collector-list" id="collector-list"><p class="empty-state">Connect the owner wallet to load collector events.</p></div><button class="button button-ghost full" id="manage-collectors-btn">Authorize collector</button></div></div></section>
+
+    <section class="rewards-section section-shell" id="rewards"><div class="rewards-hero"><div><span class="eyebrow">REWARDS LEDGER</span><h2>Earned from verified impact.</h2><p>Points and redemptions are read from contract state. There is no connected fulfillment catalogue.</p></div><div class="balance-card"><small>AVAILABLE ON-CHAIN BALANCE</small><strong id="balance-value">N/A</strong><span id="reward-source">Connect wallet to load balance</span></div></div><div class="reward-redemption panel"><h3>Record a redemption</h3><p>Only redeem points for a reward code your organization actually fulfills.</p><form id="redemption-form"><label>Points<input id="redeem-points" type="number" min="1" step="1" required /></label><label>Fulfillment code<input id="reward-code" maxlength="120" required placeholder="Configured reward code" /></label><button class="button button-primary" type="submit">Redeem on-chain</button></form></div><div class="reward-ledger panel"><h3>Reward transactions</h3><div id="reward-ledger"><p class="empty-state">Connect wallet to load reward transactions.</p></div></div></section>
+  <div class="live-tx-panel" aria-live="polite"><span class="eyebrow">TRANSACTION STATUS</span><p id="tx-status">No blockchain transaction has been submitted.</p></div>
+  </main>
+  <footer class="site-footer section-shell"><a class="brand" href="#top"><span class="brand-mark">↗</span><span>Eco<span>Chain</span></span></a><p>Making circular impact visible, verifiable and rewarding.</p><span>© 2024 EcoChain · Contract-backed experience</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+  <script src="contract-abi.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
